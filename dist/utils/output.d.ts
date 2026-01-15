@@ -1,0 +1,18 @@
+import Table from 'cli-table3';
+export declare function banner(): void;
+export declare function success(message: string): void;
+export declare function error(message: string): void;
+export declare function warn(message: string): void;
+export declare function info(message: string): void;
+export declare function heading(text: string): void;
+export declare function subheading(text: string): void;
+export declare function item(text: string, indent?: number): void;
+export declare function link(url: string): string;
+export declare function count(n: number): string;
+export declare function highlight(text: string): string;
+export declare function spinner(text: string): import("ora").Ora;
+export declare function createTable(headers: string[]): Table.Table;
+export declare function saveJson(data: unknown, filepath: string): Promise<void>;
+export declare function saveCsv(rows: string[][], filepath: string): Promise<void>;
+export declare function saveText(content: string, filepath: string): Promise<void>;
+export declare function randomFact(): void;
